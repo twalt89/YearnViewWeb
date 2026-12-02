@@ -27,27 +27,6 @@ document.addEventListener("DOMContentLoaded", () => {
     sections.forEach((section) => navObserver.observe(section));
   }
 
-  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const revealItems = Array.from(document.querySelectorAll(".story-band, .feature-row, .closing-band"));
-
-  if ("IntersectionObserver" in window && !prefersReducedMotion && revealItems.length > 0) {
-    revealItems.forEach((item) => item.classList.add("is-hidden-reveal"));
-
-    const revealObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.remove("is-hidden-reveal");
-            revealObserver.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12 }
-    );
-
-    revealItems.forEach((item) => revealObserver.observe(item));
-  }
-
   const aspectButtons = Array.from(document.querySelectorAll(".aspect-btn"));
   const aspectScreen = document.getElementById("aspectScreen");
   const aspectBadge = document.getElementById("aspectBadge");
