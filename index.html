@@ -41,14 +41,16 @@
         <p class="availability-note">Coming soon. Not yet available for download.</p>
       </div>
 
-      <div class="hero-media">
-        <img
-          src="images/vision-pro-hero.jpg"
-          alt="Apple Vision Pro headset in studio lighting"
-          width="1600"
-          height="900"
-          decoding="async"
-        >
+      <div class="wrap hero-media">
+        <figure class="media-frame">
+          <img
+            src="images/vision-pro-hero.jpg"
+            alt="View from behind a person on a couch wearing Apple Vision Pro with the YearnView spatial window floating in front of them"
+            width="1600"
+            height="900"
+            decoding="async"
+          >
+        </figure>
       </div>
     </section>
 
@@ -58,15 +60,15 @@
         <h2>Step into your own theater.</h2>
         <p>
           Switch into a full-scale virtual cinema whenever you want a real movie night.
-          Pick a seat on the floor or up in the balcony, choose the front, middle, or back row,
-          and dim your surroundings around the screen.
+          Pick your preferred seating distance and dim your surroundings around a massive
+          screen framed by quiet, minimal dark architecture.
         </p>
       </div>
       <div class="wrap wide-media">
         <figure class="media-frame">
           <img
             src="images/cinema-theater.jpg"
-            alt="Minimalist dark visionOS virtual cinema room with ribbed ceiling and floor reflecting a widescreen film"
+            alt="Minimalist dark visionOS virtual cinema room with ribbed ceiling and floor reflecting a blue aurora on screen"
             width="1600"
             height="900"
             loading="lazy"
@@ -76,10 +78,36 @@
       </div>
     </section>
 
-    <!-- Features 2–4: Scrolling feature rows with placeholder visuals -->
+    <!-- Features 2–5: Scrolling feature rows -->
     <section class="features-band" id="features" data-nav-target="features">
       <div class="wrap">
-        <article class="feature-row">
+        <article class="feature-row" id="aspect-ratio">
+          <div class="feature-text">
+            <h3>Every movie in its true frame.</h3>
+            <p>
+              Leave awkward black bars behind. Switch instantly between 16:9, 1.85:1,
+              2.00:1, 2.20:1, and 2.39:1 CinemaScope so both your floating window and
+              the virtual cinema screen reshape to match the film.
+            </p>
+            <p class="aspect-caption" id="aspectCaption">2.39:1 Scope — Ultra-wide cinema</p>
+          </div>
+          <div class="feature-media aspect-showcase" data-aspect="2.39">
+            <div class="aspect-stage">
+              <div class="aspect-screen" id="aspectScreen">
+                <span class="aspect-badge" id="aspectBadge">2.39:1</span>
+              </div>
+            </div>
+            <div class="aspect-picker" role="group" aria-label="Aspect ratio picker preview">
+              <button type="button" class="aspect-btn" data-ratio="16:9" data-width="100" data-height="56.25" data-desc="Original (16:9) — Standard TV and series" aria-pressed="false">16:9</button>
+              <button type="button" class="aspect-btn" data-ratio="1.85:1" data-width="100" data-height="54.05" data-desc="1.85:1 Flat — Classic theatrical framing" aria-pressed="false">1.85:1</button>
+              <button type="button" class="aspect-btn" data-ratio="2.00:1" data-width="100" data-height="50" data-desc="2.00:1 Univisium — Modern prestige drama" aria-pressed="false">2.00:1</button>
+              <button type="button" class="aspect-btn" data-ratio="2.20:1" data-width="100" data-height="45.45" data-desc="2.20:1 70mm — Wide epic format" aria-pressed="false">2.20:1</button>
+              <button type="button" class="aspect-btn is-active" data-ratio="2.39:1" data-width="100" data-height="41.84" data-desc="2.39:1 Scope — Ultra-wide cinema" aria-pressed="true">2.39:1</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-row is-reversed">
           <div class="feature-text">
             <h3>Sharp 4K picture.<br>Sound that fills the room.</h3>
             <p>
@@ -99,7 +127,7 @@
           </figure>
         </article>
 
-        <article class="feature-row is-reversed">
+        <article class="feature-row">
           <div class="feature-text">
             <h3>Browse without the clutter.</h3>
             <p>
@@ -120,7 +148,7 @@
           </figure>
         </article>
 
-        <article class="feature-row">
+        <article class="feature-row is-reversed">
           <div class="feature-text">
             <h3>Controls that stay out of your way.</h3>
             <p>
