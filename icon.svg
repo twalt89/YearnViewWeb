@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">YearnView</title>
+  <desc id="description">A cyan lowercase y whose continuous bowed inner curves frame a CRT-like play area, on a midnight-blue circular field.</desc>
+  <defs>
+    <radialGradient id="background" gradientUnits="userSpaceOnUse" cx="512" cy="-64" r="650" gradientTransform="translate(0 16) scale(1 .94)">
+      <stop offset="0" stop-color="#2C59CB"/>
+      <stop offset=".3" stop-color="#193879"/>
+      <stop offset=".68" stop-color="#0A1437"/>
+      <stop offset="1" stop-color="#06071C"/>
+    </radialGradient>
+    <linearGradient id="letter" x1="0" y1="248" x2="0" y2="784" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#13BBEF"/>
+      <stop offset="1" stop-color="#00A8ED"/>
+    </linearGradient>
+    <linearGradient id="play" x1="0" y1="328" x2="0" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4AC9EF"/>
+      <stop offset="1" stop-color="#00A8ED"/>
+    </linearGradient>
+  </defs>
+  <circle id="background-layer" cx="512" cy="512" r="512" fill="url(#background)"/>
+  <g id="yearnview-mark" transform="translate(28 0)">
+    <path id="y" fill="url(#letter)" d="M240 248L350 274C338 308 334 340 334 374C334 416 337 446 350 468C362 490 405 500 484 500C563 500 606 490 618 468C631 446 634 416 634 374C634 340 630 308 618 274L728 248C740 292 744 330 744 374C744 646 744 784 486 784C408 784 334 772 268 748L294 650C349 670 410 678 480 678C564 678 604 648 622 600C624.25 594 622 590 616 592C562 610 510 614 454 614C294 614 224 552 224 416V374C224 330 228 292 240 248Z"/>
+    <path id="play-triangle" fill="url(#play)" d="M452 328L556 384L452 440Z"/>
+  </g>
+</svg>

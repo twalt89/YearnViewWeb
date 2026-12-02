@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Placeholder visual for Spatial Player Controls and Up Next">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07080b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" rx="32" fill="url(#bg3)"/>
+  <rect x="1.5" y="1.5" width="1597" height="997" rx="31" fill="none" stroke="rgba(255,255,255,0.1)"/>
+
+  <!-- Player window frame -->
+  <rect x="180" y="130" width="1240" height="698" rx="28" fill="#0b0e15" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+
+  <!-- Top floating control pills -->
+  <circle cx="242" cy="188" r="22" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.15)"/>
+  <rect x="1220" y="166" width="66" height="44" rx="22" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.15)"/>
+  <rect x="1302" y="166" width="66" height="44" rx="22" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.15)"/>
+
+  <!-- Up Next card in bottom-right -->
+  <rect x="1032" y="486" width="336" height="176" rx="20" fill="rgba(22,28,42,0.9)" stroke="rgba(74,201,239,0.45)" stroke-width="1.5"/>
+  <rect x="1056" y="512" width="108" height="72" rx="10" fill="rgba(255,255,255,0.08)"/>
+  <rect x="1182" y="518" width="90" height="12" rx="6" fill="#4ac9ef" fill-opacity="0.78"/>
+  <rect x="1182" y="544" width="156" height="14" rx="7" fill="rgba(255,255,255,0.34)"/>
+  <rect x="1056" y="604" width="288" height="36" rx="18" fill="#13bbef" fill-opacity="0.82"/>
+
+  <!-- Bottom scrubber glass capsule -->
+  <rect x="260" y="704" width="1080" height="76" rx="38" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.16)"/>
+  <circle cx="316" cy="742" r="18" fill="rgba(255,255,255,0.22)"/>
+  <rect x="364" y="737" width="840" height="10" rx="5" fill="rgba(255,255,255,0.16)"/>
+  <rect x="364" y="737" width="520" height="10" rx="5" fill="#13bbef"/>
+  <rect x="1232" y="726" width="76" height="32" rx="16" fill="rgba(255,255,255,0.12)"/>
+
+  <!-- Minimal bottom window bar -->
+  <rect x="640" y="862" width="320" height="10" rx="5" fill="rgba(255,255,255,0.22)"/>
+
+  <text x="800" y="936" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="500" fill="rgba(255,255,255,0.44)">Screenshot Placeholder — Player Controls &amp; Up Next</text>
+</svg>

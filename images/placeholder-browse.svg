@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Placeholder visual for Gaze Browsing and Profiles">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07080b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" rx="32" fill="url(#bg2)"/>
+  <rect x="1.5" y="1.5" width="1597" height="997" rx="31" fill="none" stroke="rgba(255,255,255,0.1)"/>
+
+  <!-- Floating left visionOS tab ornament -->
+  <rect x="110" y="248" width="76" height="440" rx="38" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+  <circle cx="148" cy="306" r="16" fill="#13bbef" fill-opacity="0.88"/>
+  <circle cx="148" cy="378" r="14" fill="rgba(255,255,255,0.22)"/>
+  <circle cx="148" cy="450" r="14" fill="rgba(255,255,255,0.22)"/>
+  <circle cx="148" cy="522" r="14" fill="rgba(255,255,255,0.22)"/>
+  <circle cx="148" cy="594" r="14" fill="rgba(255,255,255,0.22)"/>
+  <circle cx="148" cy="648" r="12" fill="rgba(255,255,255,0.14)"/>
+
+  <!-- Main spatial browse window -->
+  <rect x="220" y="130" width="1240" height="698" rx="30" fill="#0d1017" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+
+  <!-- Top bar & profile avatar -->
+  <rect x="272" y="176" width="180" height="22" rx="11" fill="rgba(255,255,255,0.18)"/>
+  <circle cx="1384" cy="187" r="24" fill="rgba(19,187,239,0.2)" stroke="rgba(74,201,239,0.55)" stroke-width="2"/>
+  <circle cx="1384" cy="182" r="7" fill="rgba(255,255,255,0.72)"/>
+  <path d="M1370 201 C1373 193, 1395 193, 1398 201" fill="none" stroke="rgba(255,255,255,0.72)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Featured hero banner placeholder -->
+  <rect x="272" y="236" width="1136" height="250" rx="20" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="316" y="388" width="260" height="20" rx="10" fill="rgba(255,255,255,0.24)"/>
+  <rect x="316" y="424" width="130" height="34" rx="17" fill="#13bbef" fill-opacity="0.78"/>
+
+  <!-- Card row placeholders -->
+  <rect x="272" y="528" width="264" height="240" rx="16" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="562" y="528" width="264" height="240" rx="16" fill="rgba(255,255,255,0.07)" stroke="rgba(74,201,239,0.42)" stroke-width="2"/>
+  <rect x="852" y="528" width="264" height="240" rx="16" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="1142" y="528" width="264" height="240" rx="16" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+
+  <!-- Minimal bottom window bar -->
+  <rect x="640" y="862" width="320" height="10" rx="5" fill="rgba(255,255,255,0.22)"/>
+
+  <text x="800" y="936" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="500" fill="rgba(255,255,255,0.44)">Screenshot Placeholder — Browse, Tabs &amp; Profiles</text>
+</svg>

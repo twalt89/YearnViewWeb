@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Placeholder visual for 4K Playback and Spatial Audio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07080b"/>
+    </linearGradient>
+    <radialGradient id="screenGlow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#1f4c8f" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" rx="32" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1597" height="997" rx="31" fill="none" stroke="rgba(255,255,255,0.1)"/>
+
+  <!-- Spatial video window silhouette -->
+  <rect x="180" y="130" width="1240" height="698" rx="28" fill="#0c0f16" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+  <rect x="182" y="132" width="1236" height="694" rx="26" fill="url(#screenGlow)"/>
+
+  <!-- Sound wave arcs on left and right to suggest room-filling spatial sound -->
+  <g fill="none" stroke="#4ac9ef" stroke-opacity="0.28" stroke-width="2.5">
+    <path d="M136 420 A110 110 0 0 0 136 540"/>
+    <path d="M104 385 A155 155 0 0 0 104 575"/>
+    <path d="M1464 420 A110 110 0 0 1 1464 540"/>
+    <path d="M1496 385 A155 155 0 0 1 1496 575"/>
+  </g>
+
+  <!-- Center 4K indicator -->
+  <rect x="708" y="422" width="184" height="84" rx="18" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="800" y="476" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="38" font-weight="600" fill="#f5f5f7" letter-spacing="1">4K</text>
+
+  <!-- Minimal bottom window bar -->
+  <rect x="640" y="862" width="320" height="10" rx="5" fill="rgba(255,255,255,0.22)"/>
+
+  <!-- Clean placeholder label -->
+  <text x="800" y="936" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="500" fill="rgba(255,255,255,0.44)">Screenshot Placeholder — 4K Playback &amp; Spatial Audio</text>
+</svg>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YearnView — Crave for Apple Vision Pro</title>
+  <meta name="description" content="YearnView brings Crave movies, TV shows, and live TV to Apple Vision Pro with 4K playback, spatial audio, and a private virtual cinema.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="YearnView — Crave for Apple Vision Pro">
+  <meta property="og:description" content="Watch Crave on Apple Vision Pro in 4K, spatial audio, and your own virtual cinema.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="#top">
+        <img src="icon.svg" alt="" width="28" height="28">
+        <span>YearnView</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#cinema">Cinema</a>
+        <a href="#features">Features</a>
+        <a href="#vision-pro">Apple Vision Pro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-copy">
+        <p class="eyebrow">YearnView for Apple Vision Pro</p>
+        <h1>Crave, built for your space.</h1>
+        <p class="hero-lead">
+          A calm, native way to browse and watch Crave movies, series, and live TV
+          in 4K — at your desk, on the couch, or inside your own virtual theater.
+        </p>
+        <p class="availability-note">Coming soon. Not yet available for download.</p>
+      </div>
+
+      <div class="hero-media">
+        <img
+          src="images/vision-pro-hero.jpg"
+          alt="Apple Vision Pro headset in studio lighting"
+          width="1600"
+          height="900"
+          decoding="async"
+        >
+      </div>
+    </section>
+
+    <!-- Feature 1: Virtual Cinema -->
+    <section class="story-band" id="cinema" data-nav-target="cinema">
+      <div class="wrap narrow-copy">
+        <h2>Step into your own theater.</h2>
+        <p>
+          Switch into a full-scale virtual cinema whenever you want a real movie night.
+          Pick a seat on the floor or up in the balcony, choose the front, middle, or back row,
+          and dim your surroundings around the screen.
+        </p>
+      </div>
+      <div class="wrap wide-media">
+        <figure class="media-frame">
+          <img
+            src="images/cinema-theater.jpg"
+            alt="View inside a dark virtual movie theater with floor and balcony seating facing a large screen"
+            width="1600"
+            height="900"
+            loading="lazy"
+            decoding="async"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!-- Features 2–4: Scrolling feature rows with placeholder visuals -->
+    <section class="features-band" id="features" data-nav-target="features">
+      <div class="wrap">
+        <article class="feature-row">
+          <div class="feature-text">
+            <h3>Sharp 4K picture.<br>Sound that fills the room.</h3>
+            <p>
+              Watch supported movies and shows in crisp 4K detail with spatial audio tuned
+              to your seat, keeping dialogue clear and big scenes immersive.
+            </p>
+          </div>
+          <figure class="feature-media">
+            <img
+              src="images/placeholder-4k.svg"
+              alt="Placeholder image for YearnView 4K playback and spatial audio"
+              width="1600"
+              height="1000"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+        </article>
+
+        <article class="feature-row is-reversed">
+          <div class="feature-text">
+            <h3>Browse without the clutter.</h3>
+            <p>
+              Move between Home, Movies, TV Shows, Live TV, and My Cravings from a clean
+              floating sidebar. Switch household profiles right from the top corner and
+              pick up where you left off.
+            </p>
+          </div>
+          <figure class="feature-media">
+            <img
+              src="images/placeholder-browse.svg"
+              alt="Placeholder image for YearnView gaze browsing, tabs, and profile switching"
+              width="1600"
+              height="1000"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+        </article>
+
+        <article class="feature-row">
+          <div class="feature-text">
+            <h3>Controls that stay out of your way.</h3>
+            <p>
+              Adjust subtitles, playback speed, or screen fit anytime with a glance.
+              Near the end of an episode, Up Next lets you jump straight to the next one
+              without digging through menus.
+            </p>
+          </div>
+          <figure class="feature-media">
+            <img
+              src="images/placeholder-upnext.svg"
+              alt="Placeholder image for YearnView player controls and Up Next overlay"
+              width="1600"
+              height="1000"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- Closing Vision Pro lifestyle section -->
+    <section class="closing-band" id="vision-pro" data-nav-target="vision-pro">
+      <div class="wrap wide-media">
+        <figure class="media-frame">
+          <img
+            src="images/vision-pro-home.jpg"
+            alt="Person relaxing on a sofa at night wearing Apple Vision Pro"
+            width="1600"
+            height="900"
+            loading="lazy"
+            decoding="async"
+          >
+        </figure>
+      </div>
+      <div class="wrap narrow-copy closing-copy">
+        <h2>Made for quiet nights in.</h2>
+        <p>
+          YearnView is currently in development for Apple Vision Pro and isn’t available for
+          download yet. When it launches, all you’ll need is your existing Crave subscription.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <div class="footer-brand">
+        <img src="icon.svg" alt="" width="20" height="20">
+        <span>YearnView</span>
+      </div>
+      <p class="footer-note">
+        Independent app for Apple Vision Pro. Requires an active Crave subscription.
+        Not affiliated with Bell Media or Apple.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
